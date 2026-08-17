@@ -1,0 +1,12 @@
+# 不要上传到 GitHub 的敏感文件
+.env
+
+# 生成的索引数据（本地产物，不用上传）
+index/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 年报 PDF 太大，不传（README 里写清楚去哪下载）
+*.pdf
